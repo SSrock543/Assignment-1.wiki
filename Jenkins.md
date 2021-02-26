@@ -27,13 +27,13 @@
   
 2.ไปที่ configure ที่หน้า Dashboard และไปเพื่ม credential  
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/Git-3.PNG | width=500px]]  
-กรอก username และ password ของ Github
-[[https://github.com/SSrock543/Assignment-.1/blob/main/image_jenkins/Git-4.PNG | width=500px]]  
+กรอก username และ password ของ Github  
+[[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/Git-4.PNG | width=500px]]  
   
 3.จากนั้น กลับมาที่ Job ที่สร้างและไปที่ configure โดยใน general ให้เลือก github project และ เพื่ม url github ของเรา
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/Git-7.PNG | width=500px]]  
   
-4.ใน Source Code Manager ให้เลือก git และ เพื่ม url .git ของเรา จากนั้นเลื่อก credentialของตัวเอง
+4.ใน Source Code Manager ให้เลือก git และ เพื่ม url .git ของเรา จากนั้นเลื่อก credentialของตัวเอง  
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/Git-8.PNG | width=500px]]  
   
 5.ใน Build Triggers ให้เลือก Github pull request builder  
