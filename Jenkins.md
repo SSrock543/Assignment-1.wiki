@@ -1,5 +1,5 @@
 # ขั้นตอนการติดตั้ง Jenkins
-
+  
 1.Download jenkins จาก [jenkins.io](https://www.jenkins.io/)และติดตั้ง  
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/1.png | width=500px]]  
   
@@ -19,3 +19,6 @@
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/8.PNG | width=500px]]  
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/9.PNG | width=500px]]  
   
+# ขั้นตอนการ Pull code จาก GitHub ด้วย jenkins  
+  
+1.ที่หน้า Dashboard ไปหน้า manage Plugin เพื่อ Download  
