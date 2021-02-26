@@ -43,9 +43,9 @@
    
 # วิธี Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ
 1.Download Plugin Python  
-[[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/Python.PNG | width=500px]]  
+[[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/python.PNG | width=500px]]  
 
-2.เมื่อ download แล้วไปที่ Build แล้วเลื่อก python
+2.เมื่อ download แล้วไปที่ Build แล้วเลื่อก python  
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/robot-2.PNG | width=500px]]  
 
 # วิธีทำให้ Jenkins ทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application  
@@ -53,6 +53,6 @@
 1.Download Plugin Robotframework  
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/robot-1.PNG | width=500px]]  
 
-2.เมื่อ download แล้วไปที่ Build แล้วเลื่อก python
+2.เมื่อ download แล้วไปที่ Build แล้วเลื่อก python  
 [[https://github.com/SSrock543/Assignment-1/blob/main/image_jenkins/robot-2.PNG | width=500px]]  
   
